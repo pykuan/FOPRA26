@@ -1,0 +1,5 @@
+/report
+*.pdf
+*.zip
+*.ipynb
+!Fopra26_Team_KXZ_CorrMarco_corrected.ipynb
